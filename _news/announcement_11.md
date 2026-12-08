@@ -1,7 +1,7 @@
 ---
 layout: post
 date: 2026-12-08 06:00:00
-title: New Preprint online arXiv:2612.11577v1 
+title: New Preprint online arXiv:2612.11577 
 inline: false
 ---
 
